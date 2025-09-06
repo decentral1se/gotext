@@ -19,7 +19,7 @@ func TestParsePkgTree(t *testing.T) {
 	if err != nil {
 		t.Error(err)
 	}
-	err = ParsePkgTree(pkgPath, data, true)
+	err = ParsePkgTree(pkgPath, "github.com/leonelquinteros/gotext", data, true)
 	if err != nil {
 		t.Error(err)
 	}
