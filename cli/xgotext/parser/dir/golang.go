@@ -8,7 +8,7 @@ import (
 
 	"golang.org/x/tools/go/packages"
 
-	"github.com/leonelquinteros/gotext/cli/xgotext/parser"
+	"github.com/decentral1se/gotext/cli/xgotext/parser"
 )
 
 // register go parser

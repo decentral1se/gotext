@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/leonelquinteros/gotext/cli/xgotext/parser"
+	"github.com/decentral1se/gotext/cli/xgotext/parser"
 )
 
 func TestParsePkgTree(t *testing.T) {
@@ -19,7 +19,7 @@ func TestParsePkgTree(t *testing.T) {
 	if err != nil {
 		t.Error(err)
 	}
-	err = ParsePkgTree(pkgPath, "github.com/leonelquinteros/gotext", data, true)
+	err = ParsePkgTree(pkgPath, "github.com/decentral1se/gotext", data, true)
 	if err != nil {
 		t.Error(err)
 	}

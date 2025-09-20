@@ -5,14 +5,14 @@ import (
 	"log"
 	"strings"
 
-	"github.com/leonelquinteros/gotext/cli/xgotext/parser"
-	"github.com/leonelquinteros/gotext/cli/xgotext/parser/dir"
-	pkg_tree "github.com/leonelquinteros/gotext/cli/xgotext/parser/pkg-tree"
+	"github.com/decentral1se/gotext/cli/xgotext/parser"
+	"github.com/decentral1se/gotext/cli/xgotext/parser/dir"
+	pkg_tree "github.com/decentral1se/gotext/cli/xgotext/parser/pkg-tree"
 )
 
 var (
 	pkgTree       = flag.String("pkg-tree", "", "main path: /path/to/go/pkg")
-	importPath    = flag.String("import-path", "github.com/leonelquinteros/gotext", "import path: foo.org/myproject/i18n")
+	importPath    = flag.String("import-path", "github.com/decentral1se/gotext", "import path: foo.org/myproject/i18n")
 	dirName       = flag.String("in", "", "input dir: /path/to/go/pkg")
 	outputDir     = flag.String("out", "", "output dir: /path/to/i18n/files")
 	defaultDomain = flag.String("default", "default", "Name of default domain")

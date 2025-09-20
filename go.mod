@@ -1,4 +1,4 @@
-module github.com/leonelquinteros/gotext
+module github.com/decentral1se/gotext
 
 require golang.org/x/tools v0.31.0
 

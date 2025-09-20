@@ -1,8 +1,8 @@
-[![GitHub release](https://img.shields.io/github/release/leonelquinteros/gotext.svg)](https://github.com/leonelquinteros/gotext)
+[![GitHub release](https://img.shields.io/github/release/decentral1se/gotext.svg)](https://github.com/decentral1se/gotext)
 [![MIT license](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-![Gotext build](https://github.com/leonelquinteros/gotext/workflows/Gotext%20build/badge.svg)
-[![Go Report Card](https://goreportcard.com/badge/github.com/leonelquinteros/gotext)](https://goreportcard.com/report/github.com/leonelquinteros/gotext)
-[![PkgGoDev](https://pkg.go.dev/badge/github.com/leonelquinteros/gotext)](https://pkg.go.dev/github.com/leonelquinteros/gotext)
+![Gotext build](https://github.com/decentral1se/gotext/workflows/Gotext%20build/badge.svg)
+[![Go Report Card](https://goreportcard.com/badge/github.com/decentral1se/gotext)](https://goreportcard.com/report/github.com/decentral1se/gotext)
+[![PkgGoDev](https://pkg.go.dev/badge/github.com/decentral1se/gotext)](https://pkg.go.dev/github.com/decentral1se/gotext)
 
 
 # Gotext
@@ -35,13 +35,13 @@
 
 # Documentation
 
-Refer to package documentation at (https://pkg.go.dev/github.com/leonelquinteros/gotext)
+Refer to package documentation at (https://pkg.go.dev/github.com/decentral1se/gotext)
 
 
 # Installation
 
 ```
-go get github.com/leonelquinteros/gotext
+go get github.com/decentral1se/gotext
 ```
 
 - There are no requirements or dependencies to use this package.
@@ -58,7 +58,7 @@ For quick/simple translations you can use the package level functions directly.
 ```go
 import (
     "fmt"
-    "github.com/leonelquinteros/gotext"
+    "github.com/decentral1se/gotext"
 )
 
 func main() {
@@ -82,7 +82,7 @@ Use the fmt.Printf syntax (from Go's "fmt" package) to specify how to print the 
 ```go
 import (
     "fmt"
-    "github.com/leonelquinteros/gotext"
+    "github.com/decentral1se/gotext"
 )
 
 func main() {
@@ -107,7 +107,7 @@ so you can handle each settings on their own.
 ```go
 import (
     "fmt"
-    "github.com/leonelquinteros/gotext"
+    "github.com/decentral1se/gotext"
 )
 
 func main() {
@@ -144,7 +144,7 @@ you can directly use the Po object to parse it and access the translations in th
 ```go
 import (
     "fmt"
-    "github.com/leonelquinteros/gotext"
+    "github.com/decentral1se/gotext"
 )
 
 func main() {
@@ -178,7 +178,7 @@ as defined in (https://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_no
 ```go
 import (
     "fmt"
-    "github.com/leonelquinteros/gotext"
+    "github.com/decentral1se/gotext"
 )
 
 func main() {

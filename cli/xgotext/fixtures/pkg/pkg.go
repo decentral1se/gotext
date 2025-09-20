@@ -1,6 +1,6 @@
 package pkg
 
-import "github.com/leonelquinteros/gotext"
+import "github.com/decentral1se/gotext"
 
 // SubTranslate is a sub package for testing
 type SubTranslate struct {

@@ -4,9 +4,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/leonelquinteros/gotext"       //nolint:staticcheck
-	alias "github.com/leonelquinteros/gotext" //nolint:staticcheck
-	"github.com/leonelquinteros/gotext/cli/xgotext/fixtures/pkg"
+	"github.com/decentral1se/gotext"       //nolint:staticcheck
+	alias "github.com/decentral1se/gotext" //nolint:staticcheck
+	"github.com/decentral1se/gotext/cli/xgotext/fixtures/pkg"
 )
 
 // Fake object with methods similar to gotext

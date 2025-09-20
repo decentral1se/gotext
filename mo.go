@@ -32,7 +32,7 @@ Example:
 
 	import (
 		"fmt"
-		"github.com/leonelquinteros/gotext"
+		"github.com/decentral1se/gotext"
 	)
 
 	func main() {

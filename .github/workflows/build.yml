@@ -31,7 +31,7 @@ jobs:
       run: go test -v -race ./...
 
     - name: Install xgotext CLI
-      run: go install -v github.com/leonelquinteros/gotext/cli/xgotext
+      run: go install -v github.com/decentral1se/gotext/cli/xgotext
 
     - name: Run xgotext CLI
       run: go run cli/xgotext/main.go -default test -in cli/xgotext/fixtures -out cli/xgotext/fixtures/out
